@@ -2,6 +2,7 @@
 
 Running this module writes the embedded entry text to
 /output/entry.txt, creating the output directory when needed.
+The entry text itself is the whole pick text, reproduced verbatim.
 """
 
 from pathlib import Path
